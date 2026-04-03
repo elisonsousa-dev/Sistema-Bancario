@@ -64,13 +64,13 @@ void main() {
                 String destino = scanner.nextLine();
                 System.out.println("Valor: ");
                 double tValor = scanner.nextDouble();
-                banco.tranfer(origem, destino, tValor);
+                banco.transfer(origem, destino, tValor);
                 break;
             case 6:
                 banco.listaDeContas();
                 break;
             case 7:
-                System.out.println("Saindo");
+                System.out.println("Saindo..");
                 break;
         }
     }while (opcao != 7);
